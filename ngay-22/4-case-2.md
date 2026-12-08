@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Robotaxi Cruise kéo lê người đi bộ và bị đình chỉ giấy phép tại California (2023)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Cruise, công ty xe tự lái thuộc General Motors [3]. Sản phẩm: robotaxi (xe taxi không người lái) trang bị hệ thống lái tự động (Automated Driving System, ADS) [2]. |
+| 2. Thời gian, địa điểm / bối cảnh | Vụ va chạm ngày 2/10/2023 [2] tại San Francisco, California, Mỹ [3]; xe đang chạy **không có tài xế** [2]. Cruise hoạt động tại California theo giấy phép triển khai và giấy phép thử nghiệm không người lái do DMV California cấp; ngày 24/10/2023 DMV đình chỉ hai giấy phép này [1]. Ngày 30/9/2024, NHTSA (cơ quan an toàn giao thông đường cao tốc Mỹ) công bố khoản phạt với Cruise [2]. |
+| 3. AI được dùng để làm gì | ADS tự điều khiển xe chở khách mà không cần tài xế: tự nhận biết tình huống trên đường và tự quyết định lái, dừng, di chuyển [2]. |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra.** Trong vụ va chạm ngày 2/10/2023, robotaxi Cruise chạy không người lái đã **kéo lê một người đi bộ khoảng 20 feet** trước khi dừng hẳn [2]. Sau đó, hai báo cáo Cruise gửi NHTSA **không khai** chi tiết sau va chạm này [2]. DMV California đình chỉ giấy phép vì xe "not safe for the public's operation" và vì Cruise "misrepresented any information related to safety" (khai sai thông tin liên quan tới an toàn) [1]. NHTSA phạt Cruise 1,5 triệu USD [2]. |
+| 5. Số liệu có nguồn | • **Khoảng 20 feet** (khoảng 6 m): quãng đường robotaxi kéo lê người đi bộ trước khi dừng hẳn, vụ ngày 2/10/2023 [2], [3]<br>• **2 báo cáo** gửi NHTSA không khai chi tiết sau va chạm [2]<br>• **1,5 triệu USD**: tổng tiền phạt NHTSA áp cho Cruise, công bố 30/9/2024 [2], [3]<br>• **2 giấy phép** bị DMV đình chỉ ngay, ngày 24/10/2023: giấy phép triển khai (deployment) và giấy phép thử nghiệm không người lái (driverless testing) [1] |
+| 6. Nguồn | [1] DMV Statement on Cruise LLC Suspension · California Department of Motor Vehicles (DMV) · 24/10/2023 · https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc/<br>[2] NHTSA Announces Consent Order with Cruise After Company Failed to Fully Report Crash Involving Pedestrian · National Highway Traffic Safety Administration (NHTSA) · 30/9/2024 · https://www.nhtsa.gov/press-releases/consent-order-cruise-crash-reporting<br>[3] Cruise gets $1.5 million penalty for keeping pedestrian crash details from safety regulator · TechCrunch · 30/9/2024 · https://techcrunch.com/2024/09/30/cruise-1-5-million-penalty-omitting-pedestrian-crash-details-regulator/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** robotaxi Cruise có ADS, chạy không tài xế, đã kéo lê người đi bộ khoảng 20 feet trước khi dừng hẳn [2]; hai báo cáo gửi NHTSA không khai chi tiết sau va chạm [2]; Cruise bị phạt 1,5 triệu USD và phải nộp kế hoạch khắc phục về việc tuân thủ quy định báo cáo (Standing General Order) [2]; DMV đình chỉ giấy phép vì xe không an toàn và vì Cruise khai sai thông tin về an toàn [1].<br>**Nhận định của tôi:** case này có hai tầng tác hại. Tầng thứ nhất là hành vi của AI **sau** va chạm: xe tiếp tục di chuyển và kéo lê người đi bộ thay vì dừng ngay, nhiều khả năng làm tổn thương nặng thêm. Tầng thứ hai là lỗi của tổ chức: không khai đầy đủ với cơ quan quản lý, khiến việc giám sát an toàn bị chậm. Không có tài xế trong xe nên không có người nào có thể dừng xe ngay tại chỗ.<br>**Chưa có bằng chứng** (trong các nguồn tôi đã đọc): vì sao ADS cho xe tiếp tục di chuyển sau va chạm (lỗi nhận diện, lỗi quy tắc xử lý sau va chạm hay lý do khác); phần ADS liên quan có dùng machine learning hay không; diễn biến va chạm ban đầu (người đi bộ bị gì trước khi tới trước robotaxi); mức độ thương tích cụ thể của người đi bộ; vị trí cụ thể (con đường, giao lộ) trong San Francisco nơi xảy ra va chạm. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Ngay sau va chạm với người đi bộ ngày 2/10/2023: robotaxi không có tài xế, ADS phải tự quyết định dừng ngay hay di chuyển tiếp, và xe đã kéo lê người đi bộ khoảng 20 feet trước khi dừng hẳn [2]. |
+| 2. Stakeholder bị ảnh hưởng | Người đi bộ (**không dùng** sản phẩm); những người tham gia giao thông khác ở San Francisco; Cruise và General Motors; NHTSA và DMV California (cơ quan quản lý đã nhận thông tin không đầy đủ). |
+| 3. Failure mode | **Không chuyển người (escalation failure)**, là kiểu gần nhất trong 8 kiểu. Căn cứ: đây là tình huống nguy hiểm (vừa va chạm với người), nhưng xe chạy không tài xế và hệ thống vẫn tự xử lý, cho xe di chuyển tiếp và kéo lê người đi bộ thay vì dừng ngay [2]. Nguồn **không nói** Cruise có cơ chế chuyển cho người điều hành từ xa hay không.<br>**Ghi thêm:** việc không khai đầy đủ trong báo cáo là **lỗi của tổ chức**, không thuộc 8 kiểu lỗi của AI [1], [2]. |
+| 4. Layer bắt đầu lỗi | **Chưa đủ dữ liệu. Giả thuyết: Safety system**, vì nguồn mô tả xe vẫn di chuyển sau khi va chạm với người đi bộ [2], tức là không có lớp chặn kiểu "có va chạm với người thì dừng ngay".<br>**Giả thuyết phụ: Model**, nếu hệ thống không nhận ra người đi bộ vẫn còn ở vị trí bị xe kéo lê. Nguồn không nói điều này. |
+| 5. Harm xảy ra là gì? | Người đi bộ: bị kéo lê khoảng 20 feet (**đã xảy ra**) [2]; mức thương tích các nguồn đã đọc không nêu.<br>NHTSA: nhận 2 báo cáo thiếu thông tin (**đã xảy ra**) [2].<br>DMV California: bị khai sai thông tin liên quan tới an toàn (**đã xảy ra**) [1].<br>Cruise: bị phạt 1,5 triệu USD và bị đình chỉ 2 giấy phép (**đã xảy ra**) [1], [2].<br>Người tham gia giao thông khác: **nguy cơ** gặp xe có cùng lỗi nếu xe tiếp tục chạy mà không có ai giám sát. |
+| 6. Harm lens | Injury (tổn hại thể chất) là chính; Misinformation (cơ quan quản lý nhận thông tin sai hoặc thiếu); Financial loss cho Cruise. |
+| 7. Severity | **Cao.** Nguồn ghi xe "dragged a pedestrian approximately 20 feet before coming to a complete stop" [2], và DMV kết luận xe "not safe for the public's operation" [1]. Không chấm "Nghiêm trọng" vì nguồn không nói có tử vong hay thương tích vĩnh viễn. |
+| 8. Scale | 1 người đi bộ bị kéo lê [2]; 2 giấy phép bị đình chỉ, làm dừng hoạt động không người lái của Cruise tại California [1]. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity dẫn hai câu ở trường 7 [1], [2]. Scale dựa vào số người và số giấy phép mà nguồn nêu [1], [2]. Probability và Frequency không chấm được, vì các nguồn không công bố số km Cruise đã chạy, tỷ lệ lỗi sau va chạm, hay số vụ tương tự khác. |
