@@ -4,7 +4,7 @@
 
 | Nội dung | Đánh giá của tôi và lý do |
 |---|---|
-| 1. Những tác hại chính có thể xảy ra | <!-- Điền: nhóm người hoặc đối tượng bị ảnh hưởng + loại tổn hại --> |
-| 2. Mức độ high stakes | <!-- Điền: Thấp / Trung bình / Cao + vì sao --> |
-| 3. Dữ liệu nhạy cảm có thể được sử dụng | <!-- Điền: các loại dữ liệu nhạy cảm, không ghi dữ liệu thật --> |
-| 4. Nhu cầu human review | <!-- Điền: mức độ cần review, ai review, review ở thời điểm nào --> |
+| 1. Những tác hại chính có thể xảy ra | Người ngồi trong xe (tài xế, hành khách) và cả những người **không dùng** sản phẩm như người đi bộ, người đi xe đạp, xe máy, tài xế xe khác, lực lượng cứu hộ có thể bị thương hoặc tử vong do va chạm khi AI nhận diện sai vật thể hoặc xử lý sai tình huống. Ngoài ra có thể gây thiệt hại tài sản, ùn tắc, cản trở xe cấp cứu. Tài xế còn có nguy cơ tin quá mức vào hệ thống hỗ trợ lái và mất tập trung. |
+| 2. Mức độ high stakes | **Cao.** AI trực tiếp điều khiển hoặc hỗ trợ điều khiển xe trong thời gian thực, tức là ra quyết định chứ không chỉ gợi ý. Quyết định này ảnh hưởng tới tính mạng và sức khỏe, và một lỗi thường không thể sửa lại sau khi đã xảy ra. Người đi đường không biết xe bên cạnh do AI lái và không có cách phản đối. Theo QĐ 33/2026, giao thông vận tải nằm trong 6 lĩnh vực có hệ thống AI rủi ro cao (slide trang 34). |
+| 3. Dữ liệu nhạy cảm có thể được sử dụng | Vị trí và lộ trình di chuyển (GPS); video và ảnh từ camera trong và ngoài xe (có thể chứa khuôn mặt và biển số của người đi đường); dữ liệu giám sát tài xế (hướng nhìn, khuôn mặt, mức tỉnh táo, tức là dữ liệu sinh trắc học); giọng nói trong xe; thông tin tài khoản và thanh toán của người dùng dịch vụ robotaxi. |
+| 4. Nhu cầu human review | **Cao.** Có ba thời điểm cần người review:<br>(a) **Trước khi triển khai:** kỹ sư an toàn và cơ quan quản lý duyệt kết quả thử nghiệm trước khi cho xe chạy trên đường hoặc mở rộng khu vực hoạt động.<br>(b) **Trong khi chạy:** với xe hỗ trợ lái, tài xế phải giám sát liên tục và có quyền giành lại tay lái bất kỳ lúc nào; với robotaxi, nhân viên điều hành từ xa can thiệp khi xe gặp tình huống không xử lý được.<br>(c) **Sau sự cố:** đội an toàn của hãng và cơ quan điều tra xem lại dữ liệu ghi hình để tìm nguyên nhân và quyết định thu hồi hoặc cập nhật phần mềm. |
